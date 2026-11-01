@@ -1,10 +1,14 @@
 # W1 · Nov 2 — AI landscape + math refresher
 
+Study prompts, links, and pacing: [STUDY.md](STUDY.md). Running log: [LOG.md](LOG.md).
+
 ## Learn
-- [ ] [Essence of Linear Algebra](https://www.3blue1brown.com/topics/linear-algebra), chapters 1–7
+- [ ] Closed-book retest ([STUDY.md §1](STUDY.md#1--closed-book-retest-15-minutes-before-any-video))
+- [ ] [Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab), chapters 1–7
 - [ ] Google ML Crash Course intro:
   - [ ] [Intro to Machine Learning](https://developers.google.com/machine-learning/intro-to-ml)
   - [ ] [Prerequisites and prework](https://developers.google.com/machine-learning/crash-course/prereqs-and-prework)
+- [ ] AI landscape note ([STUDY.md §4](STUDY.md#4--the-ai-landscape))
 
 ## Build
 - [x] Repo scaffold and uv environment
@@ -14,14 +18,31 @@
       (dot, matvec, rotation, shear, matmul, det2, inverse2) until every check is ✅
 - [x] **Framework pass:** `uv run marimo edit weeks/w01-setup/build.py`. Your loops vs NumPy `@`
 - [x] Answer the notebook questions below
+- [ ] **Raw pass, part 2:** `uv run marimo edit weeks/w01-setup/raw_part2.py`. Implement `rotation_z`,
+      `rotation_x`, `det3`, `rref`, `rank`, and optionally `null_space`, and write your own `my_checks`
+- [ ] Three experiments on your own code ([STUDY.md §5](STUDY.md#5--back-into-your-own-code))
 - [ ] Accounts: Kaggle, Hugging Face (needed by W3 and W10)
 - [ ] Install Quarto (`brew install --cask quarto`; needed by the first write-up)
 
-Suggested pacing: videos 1–4 + `rotation`/`shear`/`matvec` on weeknight 1; videos 5–7 +
-`matmul`/`det2`/`inverse2` on weeknight 2; Saturday for `build.py`, the questions, and the
-ML Crash Course.
+Suggested pacing is in [STUDY.md](STUDY.md).
+
+## AI landscape
+
+*(Yours to write: see [STUDY.md §4](STUDY.md#4--the-ai-landscape).)*
+
+## Prerequisite audit
+
+*(Rusty and new topics from the Crash Course prerequisites.)*
 
 ## Answers
+
+**raw_part2.py**
+
+*(Five questions, not answered yet.)*
+
+**Experiments**
+
+*(Guess, result, and gap for each experiment in [STUDY.md §5](STUDY.md#5--back-into-your-own-code).)*
 
 **raw.py**
 
